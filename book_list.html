@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Books</title>
+</head>
+<body>
+    <h1>Library Book List</h1>
+    <ul>
+        {% for book in books %}
+            <li>
+                <strong>{{ book.title }}</strong> by {{ book.author }} <br>
+                Published: {{ book.published_date }} | ISBN: {{ book.isbn }}<br>
+                {% if book.available %}
+                    ✅ Available
+                {% else %}
+                    ❌ Not Available
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
+
